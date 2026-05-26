@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PIXEL AI - Chatbot</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style/styles.css" />
+    <script src="./script/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Mobile-First Container -->
+    <div
+      class="relative w-full max-w-[412px] h-[100dvh] bg-white overflow-hidden flex flex-col"
+    >
+      <!-- Header -->
+      <header
+        class="sticky top-0 z-20 bg-white border-b-2 border-[#1E293B] px-6 py-5 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-full border-2 border-[#1E293B] bg-[#8B5CF6] flex items-center justify-center overflow-hidden"
+          >
+            <img
+              src="https://api.dicebear.com/9.x/lorelei-neutral/svg?seed=Adrian"
+              alt="AI Buddy"
+              class="w-full h-full"
+            />
+          </div>
+          <h1 class="text-2xl font-extrabold text-[#1E293B] tracking-tight">
+            PIXEL
+          </h1>
+        </div>
+      </header>
+      <!-- Chat Area -->
+      <main
+        id="chat-window"
+        class="flex-1 overflow-y-auto p-6 space-y-6 relative dot-grid custom-scrollbar"
+      >
+        <!-- Decorative Floating Shapes -->
+        <div
+          class="absolute top-12 right-8 w-14 h-14 bg-[#F472B6] border-2 border-[#1E293B] rounded-full animate-float opacity-30 -z-10"
+        ></div>
+        <div
+          class="absolute bottom-40 left-6 w-10 h-20 bg-[#FBBF24] border-2 border-[#1E293B] rounded-full rotate-45 animate-float opacity-30 -z-10"
+          style="animation-delay: 1.5s"
+        ></div>
+        <div
+          class="absolute top-1/2 left-4 w-0 h-0 border-l-[20px] border-l-transparent border-r-[20px] border-r-transparent border-b-[35px] border-b-[#34D399] -rotate-12 animate-float opacity-30 -z-10"
+          style="animation-delay: 3s"
+        ></div>
+        <div id="messages-list" class="space-y-6">
+          <!-- AI Message -->
+          <div class="flex items-start gap-3">
+            <div
+              class="w-9 h-9 rounded-full border-2 border-[#1E293B] bg-[#FBBF24] flex items-center justify-center flex-shrink-0 hard-shadow-sm overflow-hidden"
+            >
+              <img src="https://api.dicebear.com/9.x/lorelei-neutral/svg?seed=Adrian" alt="avatar" class="w-full h-full" />
+            </div>
+            <div
+              class="bg-white border-2 border-[#1E293B] p-4 rounded-2xl rounded-tl-none hard-shadow max-w-[85%]"
+            >
+              <p
+                id="welcome-text"
+                class="text-[#1E293B] leading-relaxed typing-cursor"
+              ></p>
+            </div>
+          </div>
+        </div>
+      </main>
+      <!-- Input Section -->
+      <footer class="p-5 bg-white border-t-2 border-[#1E293B]">
+        <form id="chat-form" class="flex gap-4">
+          <div class="relative flex-1">
+            <input
+              type="text"
+              id="user-input"
+              autocomplete="off"
+              placeholder="Type a message..."
+              class="w-full bg-white border-2 border-[#1E293B] rounded-2xl px-5 py-4 text-[#1E293B] font-medium focus:outline-none focus:border-[#8B5CF6] focus:ring-4 focus:ring-[#8B5CF6]/10 transition-all"
+            />
+          </div>
+          <button
+            type="submit"
+            class="w-14 h-14 bg-[#8B5CF6] border-2 border-[#1E293B] rounded-2xl flex items-center justify-center text-white hard-shadow hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1E293B] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1E293B] transition-all"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </footer>
+    </div>
+  </body>
+</html>
